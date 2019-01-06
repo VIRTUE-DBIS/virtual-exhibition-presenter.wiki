@@ -10,7 +10,6 @@ The `exhibit` represents an object that is on display in an `exhibition`.
  * **size** (Vector3f): The exhibit's size in meters. In case of an image, only x and y values are cosindered.
  * **audio** (String): The path to the dedicated audio to playe in close proximity of this exhibit. `null` if no such audio exists. Defaults to `null`.
  * **light** (boolean): Whether or not this exhibit has a dedicated spotlight. This value might be overridden by VREP settings. Defaults to `false`.
- * **id** (String): The exhibit's objectid. Will be automatically generated and is for internal use only. Cannot be user set.
  * **name** (String): The exhibit's name.
  * **type** (IMAGE | MODEL): The exhibit's type. Images are usually attached to walls, models to rooms.
  * **path** (String): The path to the exhibit's representation. In case of an image this is an image file retrievable via VREM.
