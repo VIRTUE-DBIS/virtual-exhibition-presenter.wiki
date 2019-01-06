@@ -2,6 +2,12 @@
 
 On these pages, the data model is documented.
 
+Each object has properties which are documented as follows:
+
+ * **name** (Type): Description.
+
+Sometimes the default value is specified after the description.
+After the list of properties, an example of JSON object is given.
 ---
 
 ## General Types
@@ -29,9 +35,9 @@ Be aware of Unity's left handed coordinate system: X Axis to the right, Y Axis u
 
 **Properties:**
 
- * **x** ([Decimal]()): The vector's x value.
- * **y** ([Decimal]()): The vector's y value.
- * **z** ([Decimal]()): The vector's z value.
+ * **x** ([Decimal](https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/DataModel#vector3f)): The vector's x value.
+ * **y** ([Decimal](https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/DataModel#vector3f)): The vector's y value.
+ * **z** ([Decimal](https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/DataModel#vector3f)): The vector's z value.
 
 **Example:**
 
