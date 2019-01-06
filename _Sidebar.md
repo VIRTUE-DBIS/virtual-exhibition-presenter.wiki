@@ -10,9 +10,9 @@
 <li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/DataModel">Data Model</a></li>
 <ul>
 <li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Exhibit">Exhibit</a></li>
-<li><a href="">Wall</a></li>
-<li><a href="">Room</a></li>
-<li><a href="">Exhibition</a></li>
+<li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Wall">Wall</a></li>
+<li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Room">Room</a></li>
+<li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Exhibition">Exhibition</a></li>
 </ul></li>
 
 <ul>
