@@ -1,4 +1,5 @@
 This is the general-purpose _Getting Started_ guide for Virtual Reality Exhibitions (VRE) as a user.
+In other words: For someone who wants to create and explore a VRE.
 The general-purpose _Getting Started_ guide for developpers will be available soon.
 
 # Setup
@@ -21,3 +22,6 @@ git clone https://github.com/ppanopticon/virtual-exhibition-manager.git vrem
  cd vrem
  ./gradlew clean deploy
 ```
+
+---
+
