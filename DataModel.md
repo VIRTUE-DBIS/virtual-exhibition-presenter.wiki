@@ -8,6 +8,7 @@ Each object has properties which are documented as follows:
 
 Sometimes the default value is specified after the description.
 After the list of properties, an example of JSON object is given.
+
 ---
 
 ## General Types
