@@ -2,9 +2,13 @@
 
 ![An example of a virtual exhibition room with images at walls and a 3d object](http://make.opendata.ch/wiki/_media/project:globe.jpg?w=800&tok=325eb6)
 
-This wiki mostly servers as the technical documentation of VREP.
+This wiki contains guides and a data model documentation.
 
-## Manual - User
+## Guides
+
+See the [Manual](https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Getting-Started) for a Getting Started guide for users and to learn how to setup an exhibition.
+
+## Quick Start
 
 ### Prerequisites
 
