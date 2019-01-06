@@ -25,3 +25,12 @@ git clone https://github.com/ppanopticon/virtual-exhibition-manager.git vrem
 
 ---
 
+Once the prerequisites are fulfilled, one can start creating an exhibition.
+
+## Creating an Exhibition via JSON definition
+
+Before you start it is helpful to organise the exhibition's images in a file tree (a folder hierarchy).
+Create a folder for each room you want to have, within those room folders, create four folders for each of the walls: NORTH, EAST, WEST and SOUTH. Add the corresponding images to the 'wall' folders. This helps keeping things organised.
+
+Then create an empty text file right next to your images folder and call it `exhibition.json`.
+See the [exhibition reference](https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Exhibition) for details.
