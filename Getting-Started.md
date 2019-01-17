@@ -34,3 +34,7 @@ Create a folder for each room you want to have, within those room folders, creat
 
 Then create an empty text file right next to your images folder and call it `exhibition.json`.
 See the [exhibition reference](https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Exhibition) for details.
+
+## Adding the exhibition to the backend
+
+To connect to the [MongoDB](https://docs.mongodb.com/manual/installation/) instance, we suggest to use [Robo 3T](https://robomongo.org/download). Using robo, one can easily insert a JSON representation of an exhibition.
