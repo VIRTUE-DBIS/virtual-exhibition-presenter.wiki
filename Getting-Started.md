@@ -12,6 +12,7 @@ The following steps have to be performed in any order.
 
  * Get [Steam](https://store.steampowered.com/) and [SteamVR](https://store.steampowered.com/steamvr)
  * Have a HTC Vive (Pro) and set it up. There is an excellent [manual](https://support.steampowered.com/steamvr/HTC_Vive/) for this purpose.
+ * Get the [the lates VREP release](https://github.com/dbisUnibas/virtual-exhibition-presenter/releases)
 
 **Backend**
 
