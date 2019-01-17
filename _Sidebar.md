@@ -14,8 +14,9 @@
 <li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Room">Room</a></li>
 <li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Exhibition">Exhibition</a></li>
 </ul></li>
-<li>Misc
+<li>Customization
 <ul>
+<li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Settings">VREP Settings</a></li>
 <li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Texturing">Texturing</a></li>
 </ul></li>
 <ul>
