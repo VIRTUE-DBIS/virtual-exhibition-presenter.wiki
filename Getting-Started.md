@@ -23,6 +23,7 @@ git clone https://github.com/dbisUnibas/virtual-exhibition-manager.git vrem
  cd vrem
  ./gradlew clean deploy
 ```
+ * To use the [default configuration](https://github.com/dbisUnibas/virtual-exhibition-manager/blob/master/config.json) for the backend, you will have to manually create a database named `vrem` with a collection named `exhibitions` (note the plural). This step is only required the very first time you setup VREM. We suggest to use we suggest to use [Robo 3T](https://robomongo.org/download) for this step.
 
 ---
 
