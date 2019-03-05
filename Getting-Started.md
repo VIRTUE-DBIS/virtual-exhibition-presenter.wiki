@@ -19,7 +19,7 @@ The following steps have to be performed in any order.
  * Install and setup [MongoDB](https://docs.mongodb.com/manual/installation/). _(We highly encourage the usage of [Docker](https://www.docker.com/products/docker-engine), as the Backend, [VREM](https://github.com/dbisUnibas/virtual-exhibition-manager) supports a dockerized mongo instance very well)_
  * Get the backend, [VREM](https://github.com/dbisUnibas/virtual-exhibition-manager) and build it using [Gradle](http://gradle.org/):
 ```
-git clone https://github.com/ppanopticon/virtual-exhibition-manager.git vrem
+git clone https://github.com/dbisUnibas/virtual-exhibition-manager.git vrem
  cd vrem
  ./gradlew clean deploy
 ```
