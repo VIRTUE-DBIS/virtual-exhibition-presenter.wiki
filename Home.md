@@ -6,7 +6,7 @@ This wiki contains guides and a data model documentation.
 
 ## Guides
 
-See the [Manual](https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Getting-Started) for a Getting Started guide for users and to learn how to setup an exhibition.
+See the [Manual](https://github.com/VIRTUE-DBIS/virtual-exhibition-presenter/wiki/Setup-Guide) for a Getting Started guide for users and to learn how to setup an exhibition.
 
 ## Quick Start
 
