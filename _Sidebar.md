@@ -2,11 +2,7 @@
 
 <ul>
 <li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki">Home</a></li>
-<li>Manual
-<ul>
-<li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Getting-Started">Getting Started for Users</a></li>
-<li><a href="#">Getting Started for Developers</a></li>
-</ul></li>
+<li><a href="https://github.com/VIRTUE-DBIS/virtual-exhibition-presenter/wiki/Setup-Guide">Setup Guide</a></li>
 <li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/DataModel">Data Model</a></li>
 <ul>
 <li><a href="https://github.com/dbisUnibas/virtual-exhibition-presenter/wiki/Exhibit">Exhibit</a></li>
