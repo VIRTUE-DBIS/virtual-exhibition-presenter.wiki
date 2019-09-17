@@ -17,7 +17,7 @@ VRE-x usually stands for a Virtual Reality Exhibition and is suffixed by a name,
 - Clone [VREP](https://github.com/VIRTUE-DBIS/virtual-exhibition-presenter), [VREM](https://github.com/VIRTUE-DBIS/virtual-exhibition-manager) and, if needed [VREMui](https://github.com/VIRTUE-DBIS/virtual-exhibition-manager-ui.git), VREM's User Interface.
  in a way that they are siblings in the file tree.
  - Having a JDK is required for development hence, install [OpenJDK 11](https://jdk.java.net/java-se-ri/11)
- - Having [Steam] and [SteamVR] is essential, as well as having a HTC Vive Pro setup running. Please set those up accordingly beforehand.
+ - **Important**: Having [Steam](https://store.steampowered.com/about/) and [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) is essential, as well as having a HTC Vive Pro setup running. Please set those up accordingly beforehand.
 
 ## Setup
 
