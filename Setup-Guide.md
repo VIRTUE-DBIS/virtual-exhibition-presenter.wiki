@@ -37,6 +37,7 @@ Otherwise it's pretty easy to start an appropriate MongDB docker:
 $> docker run --name vrem-container -d -p 27017:27017 mongo
 ```
 If you have MongoDB installed without docker, just make sure you have MongoDB running on localhost and port `27017`.
+
 4. Import the demo VRE (vre-mixnhack19) by calling
 ```
 $> java -jar build/libs/virtual-exhibition-manager-X.jar import-folder --config=mixnhack19.json --path=../vre-mixnhack19/exhibition --name=demo
