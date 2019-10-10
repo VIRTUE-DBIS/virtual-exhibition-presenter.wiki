@@ -44,6 +44,7 @@ $> java -jar build/libs/virtual-exhibition-manager-X.jar import-folder --config=
 ```
 5. Verify that the import was successful. Start Robo3T and connect to your database (host should be `localhost`, port `27017`). Navigating through the tree, you should see a database called _vrem_ with a collection called _exhibitions_ with a single object in it.
 6. **Optionally, only for VREM development** Start IntelliJ IDEA and open the `build.gradle` file in VREM folder to start developing on VREM.
+7. **Optionally, only for VREMui development** Start JetBrains PhpStorm (or similar) and open the VREMui folder. Run `npm install` there (PhpStorm most likely prompt you to do so).
 
 Now lets setup VREP (development):
 1. Start UnityHub and click on the **ADD** button. Navigate to your VREP folder and add the VREP folder.
