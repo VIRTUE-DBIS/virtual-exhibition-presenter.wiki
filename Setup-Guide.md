@@ -13,7 +13,7 @@ VRE-x usually stands for a Virtual Reality Exhibition and is suffixed by a name,
 
 - Grab yourself [JetBrains Toolbox](https://www.jetbrains.com/toolbox/app/) and install [IntelliJ IDEA](https://www.jetbrains.com/idea/) (used for VREM development) and [Rider](https://www.jetbrains.com/rider/) (used for VREP development)
 - Install [Unity Hub](https://unity3d.com/get-unity/download) and install the [Unity3d 2018.4.9f1 LTS]
-- Install [MongoDB](https://docs.mongodb.com/manual/installation/) -- ideally using [Docker](https://www.docker.com/) -- and [Robo3T](https://robomongo.org/download), a handy GUI for MongoDB.
+- Install [MongoDB](https://docs.mongodb.com/manual/installation/) -- ideally using [Docker](https://www.docker.com/) -- and (optionally) [Robo3T](https://robomongo.org/download), a handy GUI for MongoDB.
 - Clone [VREP](https://github.com/VIRTUE-DBIS/virtual-exhibition-presenter), [VREM](https://github.com/VIRTUE-DBIS/virtual-exhibition-manager) and, if needed [VREMui](https://github.com/VIRTUE-DBIS/virtual-exhibition-manager-ui.git), VREM's User Interface.
  in a way that they are siblings in the file tree.
  - Having a JDK is required for development hence, install [OpenJDK 11](https://jdk.java.net/java-se-ri/11)
@@ -43,18 +43,25 @@ If you have MongoDB installed without docker, just make sure you have MongoDB ru
 $> java -jar build/libs/virtual-exhibition-manager-X.jar import-folder --config=mixnhack19.json --path=../vre-mixnhack19/exhibition --name=demo
 ```
 5. Verify that the import was successful. Start Robo3T and connect to your database (host should be `localhost`, port `27017`). Navigating through the tree, you should see a database called _vrem_ with a collection called _exhibitions_ with a single object in it.
+Make a note of the "_id" field of this collection.
+If you chose not to install Robo3T, you can retrieve this collection ID simply by connecting to the database with the mongo shell:
+```bash
+$ docker exec -it <vrem-container docker container hash> /bin/sh
+$ mongo
+> use vrem
+> db.exhibitions.find({}, {_id: 1})
+```
 6. **Optionally, only for VREM development** Start IntelliJ IDEA and open the `build.gradle` file in VREM folder to start developing on VREM.
-7. **Optionally, only for VREMui development** Start JetBrains PhpStorm (or similar) and open the VREMui folder. Run `npm install` there (PhpStorm most likely prompt you to do so).
+7. **Optionally, only for VREMui development** Start JetBrains WebStorm (or similar) and open the VREMui folder. Run `npm install` there (WebStorm most likely prompts you to do so).
 
 Now lets setup VREP (development):
 1. Start UnityHub and click on the **ADD** button. Navigate to your VREP folder and add the VREP folder.
-2. Double click to open the selected Uniy3d Editor (should be 2018.4.X) and wait (this might really take a while).
+2. Select an appropriate Unity3D Editor for the project (should be 2018.4.X), open the project and wait (this might really take a while).
 3. There is the **Project** tree in the bottom of the screen, navigate to `Scenes/Exhibition` and double click it, to open that scene.
-4. Switch back to Robo3T and right-clik the single object to **Edit Document** and copy the object's ID (in our case it was `5d80e13801087e14980615a4`)
-5. Switch to Unity set Rider as your default IDE: In the Menu go to Preferences (**Edit/Preferences...**) and select **External Tools**, there chose Rider in the drop down at **External Script Editor**.
-6. Double-click the `settings.json` file (the extension might be hidden) and wait a few seconds. Rider should open the settings file. Replace the existing entry in `exhibitionIds` with the one from step `4.` above and save the file (Ctrl+S).
-7. Navigate to your VREM folder and start VREM by the following command:
+4. Set Rider as your default IDE: In the Menu go to Preferences (**Edit/Preferences...**) and select **External Tools**, there chose Rider in the drop down at **External Script Editor**.
+5. Double-click the `settings.json` file (the extension might be hidden) and wait a few seconds. Rider should open the settings file. Replace the existing entry in `exhibitionIds` with the one collected when you set up the exhibition in MongoDB above, adjust the VREM host if necessary and save the file.
+6. Navigate to your VREM folder and start VREM with the following command:
 ```
 $> java -jar build/libs/virtual-exhibition-manager-X.jar server --config=mixnhack19.json
 ```
-8. Navigate back to Unity and hit the play button
+7. Navigate back to Unity and hit the play button
