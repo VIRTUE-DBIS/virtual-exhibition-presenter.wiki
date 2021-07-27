@@ -40,7 +40,7 @@ If you have MongoDB installed without docker, just make sure you have MongoDB ru
 
 4. Import the demo VRE (vre-mixnhack19) by calling
 ```
-$> java -jar build/libs/virtual-exhibition-manager-X.jar import-folder --config=mixnhack19.json --path=../vre-mixnhack19/exhibition --name=demo
+$> java -jar build/libs/virtual-exhibition-manager-X.jar import-folder --config=../vre-mixnhack19/mixnhack19.json --path=../vre-mixnhack19/exhibition --name=demo
 ```
 5. Verify that the import was successful. Start Robo3T and connect to your database (host should be `localhost`, port `27017`). Navigating through the tree, you should see a database called _vrem_ with a collection called _exhibitions_ with a single object in it.
 Make a note of the "_id" field of this collection.
