@@ -60,7 +60,7 @@ Now lets setup VREP (development):
 3. There is the **Project** tree in the bottom of the screen, navigate to `Scenes/Exhibition` and double click it, to open that scene.
 4. Set Rider as your default IDE: In the Menu go to Preferences (**Edit/Preferences...**) and select **External Tools**, there chose Rider in the drop down at **External Script Editor**.
 5. Double-click the `settings.json` file (the extension might be hidden) and wait a few seconds. Rider should open the settings file. Replace the existing entry in `exhibitionIds` with the one collected when you set up the exhibition in MongoDB above, adjust the VREM host if necessary and save the file.
-6. Navigate to your VREM folder and start VREM with the following command:
+6. Navigate to your VREM folder and start VREM with the following command (either create your config your copy the config from the `vre-x` folder into VREM:
 ```
 $> java -jar build/libs/virtual-exhibition-manager-X.jar server --config=mixnhack19.json
 ```
