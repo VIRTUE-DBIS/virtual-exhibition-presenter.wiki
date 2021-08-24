@@ -26,21 +26,21 @@ First, we'll set up VREM and import a VRE (we use for this setup a demo VRE, cre
 1. Navigate to your VREM clone
 2. Build VREM by calling
 ```
-$> ./gradlew build
+./gradlew build
 ```
 3. Start MongoDB by calling (if you used Docker for MongoDB, as we recommend)
 ```
-$> ./startdb.sh
+./startdb.sh
 ```
 Otherwise it's pretty easy to start an appropriate MongDB docker:
 ```
-$> docker run --name vrem-container -d -p 27017:27017 mongo
+docker run --name vrem-container -d -p 27017:27017 mongo
 ```
 If you have MongoDB installed without docker, just make sure you have MongoDB running on localhost and port `27017`.
 
 4. Import the demo VRE (vre-mixnhack19) by calling
 ```
-$> java -jar build/libs/virtual-exhibition-manager-X.jar import-folder --config=../vre-mixnhack19/mixnhack19.json --path=../vre-mixnhack19/exhibition --name=demo
+java -jar build/libs/virtual-exhibition-manager-X.jar import-folder --config=../vre-mixnhack19/mixnhack19.json --path=../vre-mixnhack19/exhibition --name=demo
 ```
 5. Verify that the import was successful. Start Robo3T and connect to your database (host should be `localhost`, port `27017`). Navigating through the tree, you should see a database called _vrem_ with a collection called _exhibitions_ with a single object in it.
 Make a note of the "_id" field of this collection.
@@ -62,6 +62,6 @@ Now lets setup VREP (development):
 5. Double-click the `settings.json` file (the extension might be hidden) and wait a few seconds. Rider should open the settings file. Replace the existing entry in `exhibitionIds` with the one collected when you set up the exhibition in MongoDB above, adjust the VREM host if necessary and save the file.
 6. Navigate to your VREM folder and start VREM with the following command (either create your config your copy the config from the `vre-x` folder into VREM:
 ```
-$> java -jar build/libs/virtual-exhibition-manager-X.jar server --config=mixnhack19.json
+java -jar build/libs/virtual-exhibition-manager-X.jar server --config=mixnhack19.json
 ```
 7. Navigate back to Unity and hit the play button
