@@ -31,7 +31,7 @@ unzip build/distributions/virtual-exhibition-manager-$
 ```
 3. Start MongoDB by calling (if you used Docker for MongoDB, as we recommend)
 ```
-./startdb.sh
+./launch_db.sh
 ```
 Otherwise it's pretty easy to start an appropriate MongDB docker:
 ```
