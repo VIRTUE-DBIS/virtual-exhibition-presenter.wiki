@@ -12,7 +12,7 @@ VRE-x usually stands for a Virtual Reality Exhibition and is suffixed by a name,
 ## Prerequisites:
 
 - Grab yourself [JetBrains Toolbox](https://www.jetbrains.com/toolbox/app/) and install [IntelliJ IDEA](https://www.jetbrains.com/idea/) (used for VREM development) and [Rider](https://www.jetbrains.com/rider/) (used for VREP development)
-- Install [Unity Hub](https://unity3d.com/get-unity/download) and install the [Unity3d 2018.4.9f1 LTS]
+- Install [Unity Hub](https://unity3d.com/get-unity/download) and install the newest version of [Unity3d 2020.3.X LTS]
 - Install [MongoDB](https://docs.mongodb.com/manual/installation/) -- ideally using [Docker](https://www.docker.com/) -- and (optionally) [Robo3T](https://robomongo.org/download), a handy GUI for MongoDB.
 - Clone [VREP](https://github.com/VIRTUE-DBIS/virtual-exhibition-presenter), [VREM](https://github.com/VIRTUE-DBIS/virtual-exhibition-manager) and, if needed [VREMui](https://github.com/VIRTUE-DBIS/virtual-exhibition-manager-ui.git), VREM's User Interface.
  in a way that they are siblings in the file tree.
